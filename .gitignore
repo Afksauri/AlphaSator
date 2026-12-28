@@ -1,0 +1,12 @@
+node_modules
+dist
+.vercel
+.cache
+*.tsbuildinfo
+AGENTS.md
+SENTRY_INBOX.md
+.env
+.env.*
+secrets/
+__pycache__
+*.pyc
