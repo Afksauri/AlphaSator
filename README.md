@@ -2,6 +2,8 @@
 
 Universal 5×5 Sator Square Atlas — an exhaustive combinatorial solver and interactive epigraphic explorer across world languages and writing systems.
 
+**Live demo:** [alphasator.vercel.app](https://alphasator.vercel.app)
+
 ## Highlights
 
 - **82 languages analyzed, 60 solved:** **494,163** strict 4-way symmetric 5×5 Sator squares (**178,694** exact 5/5 unaccented), drawn from **1,805,854** normalized 5-letter word forms.
